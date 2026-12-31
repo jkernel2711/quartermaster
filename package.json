@@ -1,0 +1,7 @@
+{
+  "name": "quartermaster",
+  "version": "1.0.0",
+  "description": "Demand forecasting + inventory optimisation cockpit (no dependencies)",
+  "type": "module",
+  "scripts": { "start": "node server.js" }
+}

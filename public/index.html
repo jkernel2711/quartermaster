@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quartermaster</title>
+<meta name="description" content="Demand forecasting and inventory optimisation cockpit.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23c6f24e'/%3E%3Cpath d='M9 22V10l7 8 7-8v12' stroke='%2310170a' stroke-width='3' fill='none' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <div class="brand"><div class="logo">Q</div><div>Quartermaster<small>your stock, simplified</small></div></div>
+    <nav id="nav" style="display:contents"></nav>
+    <div class="sp"></div>
+    <div class="smart" id="smart"></div>
+    <div class="foot">Quick search <kbd>Ctrl K</kbd></div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <h1 id="title">Cockpit</h1><span class="sub" id="today"></span><span class="sp"></span>
+      <button class="btn" data-act="pal"><span class="mut">Search</span> <kbd>Ctrl K</kbd></button>
+      <button class="btn" id="scen-btn" data-act="scen"></button>
+      <button class="btn" id="cart-pill" data-act="cart" title="Order desk"></button>
+      <button class="btn" id="theme-btn" data-act="theme" title="Toggle theme"></button>
+    </header>
+    <div id="view"></div>
+  </main>
+</div>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer"></aside>
+<div class="pal" id="pal"><input id="pal-in" placeholder="Jump to a SKU, view or action…" autocomplete="off"><ul id="pal-ul"></ul></div>
+<div class="toasts" id="toasts"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
